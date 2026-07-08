@@ -5,7 +5,7 @@
 import { Link } from "wouter";
 import Layout, { SectionTitle } from "@/components/Layout";
 import ServiceCard from "@/components/ServiceCard";
-import { SERVICES, CATEGORIES, WHATSAPP_LINK } from "@/lib/servicesData";
+import { SERVICES, CATEGORIES, PAYMENT_CATEGORY, WHATSAPP_LINK, WHATSAPP_NUMBER } from "@/lib/servicesData";
 
 const FEATURES = [
   { icon: "⚙️", title: "خبرة تقنية", desc: "فريق محترف مع خبرة واسعة لتنفيذ مشاريعك بأعلى جودة." },
@@ -49,8 +49,80 @@ export default function Home() {
         </div>
       </section>
 
-      {/* أقسام الخدمات الخمسة */}
-      {CATEGORIES.map((cat) => (
+      {/* قسم الدفع والاشتراكات — قسم مميز بتصميم بريميوم خاص */}
+      <section className="py-16 relative overflow-hidden" id={PAYMENT_CATEGORY} style={{ background: "linear-gradient(160deg, #0a1f33 0%, #0e2a47 50%, #123a5e 100%)" }}>
+        {/* زخارف خلفية */}
+        <div className="absolute inset-0 opacity-[0.06] pointer-events-none" style={{ backgroundImage: "radial-gradient(circle at 20% 30%, #c9a13b 0, transparent 40%), radial-gradient(circle at 80% 70%, #c9a13b 0, transparent 35%)" }} />
+        <div className="container relative z-10">
+          {/* رأس القسم */}
+          <div className="text-center mb-12">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-[#c9a13b]/15 border border-[#c9a13b]/40 text-[#c9a13b] text-xs font-bold tracking-wide mb-4">
+              ✨ جديد — حلول مالية متكاملة
+            </span>
+            <div className="flex items-center justify-center gap-4">
+              <span className="h-[3px] w-16 md:w-40 bg-gradient-to-l from-[#c9a13b] to-transparent rounded-full" />
+              <h2 className="text-2xl md:text-3xl font-extrabold text-white whitespace-nowrap">خدمات الدفع والاشتراكات</h2>
+              <span className="h-[3px] w-16 md:w-40 bg-gradient-to-r from-[#c9a13b] to-transparent rounded-full" />
+            </div>
+            <p className="text-gray-300 max-w-2xl mx-auto mt-4 leading-relaxed">
+              بطاقات دفع دولية، دفع الاشتراكات العالمية، تحويل الأموال وأكثر — كل ما تحتاجه من حلول مالية رقمية في مكان واحد بأمان وسرعة.
+            </p>
+          </div>
+
+          {/* بطاقات الدفع المميزة */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {SERVICES.filter((s) => s.category === PAYMENT_CATEGORY).map((s) => {
+              const orderLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`مرحباً، أرغب بطلب خدمة: ${s.title}`)}`;
+              return (
+                <div
+                  key={s.slug}
+                  className="group relative rounded-2xl p-[1px] transition-transform duration-300 hover:-translate-y-1.5"
+                  style={{ background: "linear-gradient(160deg, rgba(201,161,59,0.55), rgba(255,255,255,0.08) 40%, rgba(201,161,59,0.25))" }}
+                >
+                  <div className="rounded-2xl bg-white/[0.06] backdrop-blur-md p-6 h-full flex flex-col">
+                    <div className="flex items-center gap-4 mb-4">
+                      <span
+                        className="w-14 h-14 rounded-xl flex items-center justify-center text-2xl text-white font-bold shadow-lg shrink-0"
+                        style={{ background: s.gradient }}
+                      >
+                        {s.icon}
+                      </span>
+                      <h3 className="text-white font-bold leading-snug">{s.title}</h3>
+                    </div>
+                    <p className="text-sm text-gray-300 leading-relaxed flex-1">{s.shortDesc}</p>
+                    <div className="flex gap-3 mt-6">
+                      <a
+                        href={orderLink}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="flex-1 text-center py-2.5 rounded-lg bg-[#c9a13b] text-[#0e2a47] font-bold text-sm hover:bg-[#dcb44a] transition-colors"
+                      >
+                        اطلب الآن
+                      </a>
+                      <Link
+                        href={`/service/${s.slug}`}
+                        className="flex-1 text-center py-2.5 rounded-lg border border-white/25 text-white font-bold text-sm hover:bg-white/10 transition-colors"
+                      >
+                        تفاصيل
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          {/* شريط ثقة */}
+          <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-3 mt-10 text-sm text-gray-300">
+            <span>🔒 معاملات آمنة وموثوقة</span>
+            <span>⚡ تنفيذ فوري خلال دقائق</span>
+            <span>💬 دعم مباشر على مدار الساعة</span>
+          </div>
+        </div>
+      </section>
+
+      {/* باقي أقسام الخدمات */}
+      {CATEGORIES.filter((c) => c !== PAYMENT_CATEGORY).map((cat) => (
         <section key={cat} className="py-14" id={cat}>
           <div className="container">
             <SectionTitle>{cat}</SectionTitle>
