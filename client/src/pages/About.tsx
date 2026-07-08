@@ -1,0 +1,67 @@
+/**
+ * صفحة لماذا نحن — نسخ مرجعي من alealamimt.netlify.app (انظر ideas.md)
+ */
+import Layout, { SectionTitle } from "@/components/Layout";
+import { WHATSAPP_LINK } from "@/lib/servicesData";
+
+const POINTS = [
+  { icon: "🎯", title: "خبرة واحترافية", desc: "تعامل دقيق مع جميع سياسات المنصات الكبرى." },
+  { icon: "⚡", title: "سرعة في التنفيذ", desc: "تنجز خدماتك بأسرع وقت ممكن مع جودة عالية." },
+  { icon: "🎧", title: "دعم متواصل", desc: "فريق دعم متاح على مدار الساعة عبر الواتساب." },
+  { icon: "✅", title: "نتائج مضمونة", desc: "نلتزم بإيصالك لأفضل النتائج بشفافية تامة." },
+];
+
+export default function About() {
+  return (
+    <Layout>
+      <section style={{ background: "linear-gradient(135deg, #0e2a47 0%, #144a6b 60%, #0a1f33 100%)" }}>
+        <div className="container py-14 text-center">
+          <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-3">لماذا مؤسسة غيث؟</h1>
+          <p className="text-[#c9a13b] font-bold text-lg">شريكك الموثوق نحو القمة في عالم الخدمات الرقمية.</p>
+        </div>
+      </section>
+
+      <section className="py-14">
+        <div className="container max-w-3xl mx-auto">
+          <div className="bg-white rounded-2xl shadow-md p-6 md:p-10 text-center" dir="rtl">
+            <p className="text-gray-600 leading-loose text-base md:text-lg">
+              مؤسسة غيث للتسويق والتطوير والتوثيق هي وجهتك الاحترافية لكل ما يخص الحضور
+              الرقمي: من التوثيق الرسمي بالعلامة الزرقاء على واتساب وفيسبوك وإنستجرام، مروراً
+              بأقوى البرامج التسويقية، وصولاً إلى تصميم وبرمجة المواقع والمتاجر والتطبيقات،
+              ونشر الإعلانات الفعّالة.
+            </p>
+            <p className="text-gray-600 leading-loose text-base md:text-lg mt-4">
+              نؤمن أن نجاح عملائنا هو هدفنا الأول، ولذلك نقدم كل خدماتنا بدقة عالية وفريق
+              متخصص يرافقك خطوة بخطوة لضمان أفضل النتائج.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="pb-14">
+        <div className="container">
+          <SectionTitle>ما يميزنا</SectionTitle>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {POINTS.map((p) => (
+              <div key={p.title} className="bg-white rounded-2xl shadow-md p-6 text-center" dir="rtl">
+                <div className="text-4xl mb-3">{p.icon}</div>
+                <h3 className="font-bold text-[#0e2a47] mb-2">{p.title}</h3>
+                <p className="text-sm text-gray-500 leading-relaxed">{p.desc}</p>
+              </div>
+            ))}
+          </div>
+          <div className="text-center mt-10">
+            <a
+              href={WHATSAPP_LINK}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-block px-8 py-3 rounded-lg bg-[#c9a13b] text-[#0e2a47] font-bold hover:bg-[#dcb44a] transition-colors"
+            >
+              أطلب الآن
+            </a>
+          </div>
+        </div>
+      </section>
+    </Layout>
+  );
+}
