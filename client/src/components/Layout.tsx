@@ -35,7 +35,7 @@ export function Header() {
             <span className="text-[#c9a13b] font-extrabold text-lg md:text-xl">غ</span>
           </div>
           <div className="leading-tight">
-            <div className="font-extrabold text-[#0e2a47] text-base md:text-lg">مؤسسة غيث</div>
+            <div className="font-extrabold text-[#0e2a47] text-base md:text-lg">متجر غيث</div>
             <div className="text-[10px] md:text-xs text-gray-500">للتسويق والتطوير</div>
           </div>
         </Link>
@@ -125,20 +125,19 @@ export function Footer() {
   return (
     <footer className="bg-[#0a1f33] text-white" dir="rtl">
       <div className="container py-12 grid grid-cols-1 md:grid-cols-3 gap-10">
-        {/* عن المؤسسة */}
+        {/* عن المتجر */}
         <div>
           <div className="flex items-center gap-3 mb-4">
             <div className="w-11 h-11 rounded-lg bg-[#0e2a47] flex items-center justify-center border-2 border-[#c9a13b]">
               <span className="text-[#c9a13b] font-extrabold text-xl">غ</span>
             </div>
             <div className="leading-tight">
-              <div className="font-extrabold text-white">مؤسسة غيث</div>
+              <div className="font-extrabold text-white">متجر غيث</div>
               <div className="text-xs text-gray-400">للتسويق والتطوير</div>
             </div>
           </div>
           <p className="text-sm text-gray-300 leading-relaxed">
-            مؤسسة غيث للتسويق والتطوير — توثيق Whatsapp و Instagram و Facebook، البرامج
-            التسويقية، تصميم وبرمجة المواقع والمتاجر والتطبيقات، ونشر الإعلانات.
+            متجر غيث — وجهتكم الاحترافية لخدمات التسويق الرقمي، توثيق الحسابات، البرامج التقنية، وتطوير الحلول البرمجية المتكاملة بأعلى معايير الجودة.
           </p>
         </div>
 
@@ -197,7 +196,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-white/10 py-4 text-center text-xs text-gray-400">
-        © 2026 مؤسسة غيث للتسويق والتطوير. جميع الحقوق محفوظة.
+        © 2026 متجر غيث. جميع الحقوق محفوظة.
       </div>
     </footer>
   );

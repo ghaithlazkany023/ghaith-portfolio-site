@@ -20,9 +20,9 @@ export default function Services() {
       {/* رأس الصفحة */}
       <section style={{ background: "linear-gradient(135deg, #0e2a47 0%, #144a6b 60%, #0a1f33 100%)" }}>
         <div className="container py-14 text-center">
-          <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-3">خدماتنا</h1>
+          <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-3">خدماتنا الاحترافية</h1>
           <p className="text-gray-300 max-w-xl mx-auto">
-            تصفح جميع خدمات مؤسسة غيث للتسويق والتطوير واختر ما يناسب نشاطك.
+            اكتشف مجموعة واسعة من الخدمات الرقمية المتكاملة التي يقدمها متجر غيث لمساعدتك في تحقيق أهدافك.
           </p>
         </div>
       </section>

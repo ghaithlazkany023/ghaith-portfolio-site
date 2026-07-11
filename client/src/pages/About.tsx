@@ -5,10 +5,10 @@ import Layout, { SectionTitle } from "@/components/Layout";
 import { WHATSAPP_LINK } from "@/lib/servicesData";
 
 const POINTS = [
-  { icon: "🎯", title: "خبرة واحترافية", desc: "تعامل دقيق مع جميع سياسات المنصات الكبرى." },
-  { icon: "⚡", title: "سرعة في التنفيذ", desc: "تنجز خدماتك بأسرع وقت ممكن مع جودة عالية." },
-  { icon: "🎧", title: "دعم متواصل", desc: "فريق دعم متاح على مدار الساعة عبر الواتساب." },
-  { icon: "✅", title: "نتائج مضمونة", desc: "نلتزم بإيصالك لأفضل النتائج بشفافية تامة." },
+  { icon: "🎯", title: "خبرة واحترافية", desc: "تعامل دقيق مع جميع سياسات المنصات الكبرى لضمان أفضل النتائج." },
+  { icon: "⚡", title: "سرعة في التنفيذ", desc: "نحرص على إنجاز خدماتك بأسرع وقت ممكن مع الحفاظ على الجودة." },
+  { icon: "🎧", title: "دعم متواصل", desc: "فريق دعم متاح لمساعدتك والإجابة على استفساراتك عبر الواتساب." },
+  { icon: "✅", title: "نتائج مضمونة", desc: "نلتزم بتقديم حلول فعالة وشفافة تلبي تطلعاتك الرقمية." },
 ];
 
 export default function About() {
@@ -16,8 +16,8 @@ export default function About() {
     <Layout>
       <section style={{ background: "linear-gradient(135deg, #0e2a47 0%, #144a6b 60%, #0a1f33 100%)" }}>
         <div className="container py-14 text-center">
-          <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-3">لماذا مؤسسة غيث؟</h1>
-          <p className="text-[#c9a13b] font-bold text-lg">شريكك الموثوق نحو القمة في عالم الخدمات الرقمية.</p>
+          <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-3">لماذا متجر غيث؟</h1>
+          <p className="text-[#c9a13b] font-bold text-lg">شريكك الموثوق نحو التميز في عالم الخدمات الرقمية.</p>
         </div>
       </section>
 
@@ -25,14 +25,13 @@ export default function About() {
         <div className="container max-w-3xl mx-auto">
           <div className="bg-white rounded-2xl shadow-md p-6 md:p-10 text-center" dir="rtl">
             <p className="text-gray-600 leading-loose text-base md:text-lg">
-              مؤسسة غيث للتسويق والتطوير والتوثيق هي وجهتك الاحترافية لكل ما يخص الحضور
-              الرقمي: من التوثيق الرسمي بالعلامة الزرقاء على واتساب وفيسبوك وإنستجرام، مروراً
-              بأقوى البرامج التسويقية، وصولاً إلى تصميم وبرمجة المواقع والمتاجر والتطبيقات،
-              ونشر الإعلانات الفعّالة.
+              متجر غيث هو وجهتكم الاحترافية الرائدة لكل ما يخص الحضور الرقمي المتكامل. 
+              نتخصص في تقديم خدمات التوثيق الرسمي بالعلامة الزرقاء، وتوفير الحلول التقنية المبتكرة، 
+              بالإضافة إلى تطوير المواقع والمتاجر الإلكترونية وإدارة الحملات الإعلانية الفعّالة.
             </p>
             <p className="text-gray-600 leading-loose text-base md:text-lg mt-4">
-              نؤمن أن نجاح عملائنا هو هدفنا الأول، ولذلك نقدم كل خدماتنا بدقة عالية وفريق
-              متخصص يرافقك خطوة بخطوة لضمان أفضل النتائج.
+              نحن هنا لنحول طموحاتكم الرقمية إلى واقع ملموس، من خلال فريق متخصص يرافقكم 
+              بكل شغف واحترافية لضمان نمو وتطور أعمالكم في الفضاء الرقمي.
             </p>
           </div>
         </div>
@@ -57,7 +56,7 @@ export default function About() {
               rel="noreferrer"
               className="inline-block px-8 py-3 rounded-lg bg-[#c9a13b] text-[#0e2a47] font-bold hover:bg-[#dcb44a] transition-colors"
             >
-              أطلب الآن
+              تواصل معنا الآن
             </a>
           </div>
         </div>

@@ -8,12 +8,12 @@ import ServiceCard from "@/components/ServiceCard";
 import { SERVICES, CATEGORIES, PAYMENT_CATEGORY, WHATSAPP_LINK, WHATSAPP_NUMBER } from "@/lib/servicesData";
 
 const FEATURES = [
-  { icon: "⚙️", title: "خبرة تقنية", desc: "فريق محترف مع خبرة واسعة لتنفيذ مشاريعك بأعلى جودة." },
-  { icon: "⏱", title: "سرعة في التنفيذ", desc: "ننجز خدماتك بأسرع وقت ممكن دون المساومة على الجودة." },
-  { icon: "🛡", title: "ضمان حقيقي", desc: "خدماتنا مضمونة وتلتزم بأعلى معايير الاحترافية والثقة." },
-  { icon: "💲", title: "أسعار تنافسية", desc: "أسعار مدروسة تناسب مختلف الميزانيات بلا مفاجآت." },
-  { icon: "🎧", title: "دعم مباشر", desc: "دعم فني متواصل عبر الواتساب طوال الأسبوع." },
-  { icon: "🔧", title: "تكامل شامل", desc: "حلول متكاملة من التوثيق إلى التسويق والبرمجة." },
+  { icon: "⚙️", title: "خبرة تقنية", desc: "فريق محترف بخبرة واسعة لتنفيذ مشاريعك بأعلى معايير الجودة." },
+  { icon: "⏱", title: "سرعة في التنفيذ", desc: "نحرص على إنجاز طلباتك في وقت قياسي مع دقة متناهية." },
+  { icon: "🛡", title: "ضمان وموثوقية", desc: "خدماتنا مبنية على الثقة والالتزام الكامل بأعلى معايير الاحترافية." },
+  { icon: "💲", title: "أسعار تنافسية", desc: "نقدم باقات متنوعة بأسعار مدروسة تناسب تطلعاتك وميزانيتك." },
+  { icon: "🎧", title: "دعم مباشر", desc: "فريقنا متواجد دائماً لمساعدتك عبر الواتساب على مدار الساعة." },
+  { icon: "🔧", title: "حلول متكاملة", desc: "نغطي كافة احتياجاتك الرقمية من التوثيق إلى التسويق والبرمجة." },
 ];
 
 export default function Home() {
@@ -23,19 +23,19 @@ export default function Home() {
       <section className="relative overflow-hidden" style={{ background: "linear-gradient(135deg, #0e2a47 0%, #144a6b 55%, #0a1f33 100%)" }}>
         <div className="container py-20 md:py-28 text-center relative z-10">
           <h1 className="text-3xl md:text-5xl font-extrabold text-white leading-tight mb-3">
-            نجاحك الرقمي يبدأ من
-            <span className="block text-[#c9a13b] mt-2">مؤسسة غيث</span>
+            ارتقِ بحضورك الرقمي مع
+            <span className="block text-[#c9a13b] mt-2">متجر غيث</span>
           </h1>
           <p className="max-w-2xl mx-auto text-gray-300 text-base md:text-lg leading-relaxed mt-5">
-            وجهتك الاحترافية لخدمات التوثيق الرسمي، البرامج التسويقية، تصميم وبرمجة المواقع
-            والمتاجر والتطبيقات، ونشر الإعلانات الفعّالة.
+            شريكك الاستراتيجي لخدمات التوثيق الرسمي، الحلول التقنية المبتكرة، 
+            تطوير المواقع والمتاجر الإلكترونية، وإدارة الحملات الإعلانية الناجحة.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 mt-8">
             <Link
               href="/services"
               className="px-7 py-3 rounded-lg bg-[#c9a13b] text-[#0e2a47] font-bold hover:bg-[#dcb44a] transition-colors"
             >
-              تصفح الخدمات
+              تصفح خدماتنا
             </Link>
             <a
               href={WHATSAPP_LINK}
@@ -43,7 +43,7 @@ export default function Home() {
               rel="noreferrer"
               className="px-7 py-3 rounded-lg border-2 border-white/70 text-white font-bold hover:bg-white/10 transition-colors"
             >
-              أطلب الآن
+              اطلب الآن
             </a>
           </div>
         </div>
@@ -57,7 +57,7 @@ export default function Home() {
           {/* رأس القسم */}
           <div className="text-center mb-12">
             <span className="inline-block px-4 py-1.5 rounded-full bg-[#c9a13b]/15 border border-[#c9a13b]/40 text-[#c9a13b] text-xs font-bold tracking-wide mb-4">
-              ✨ جديد — حلول مالية متكاملة
+              ✨ حلول مالية متكاملة
             </span>
             <div className="flex items-center justify-center gap-4">
               <span className="h-[3px] w-16 md:w-40 bg-gradient-to-l from-[#c9a13b] to-transparent rounded-full" />
@@ -65,7 +65,7 @@ export default function Home() {
               <span className="h-[3px] w-16 md:w-40 bg-gradient-to-r from-[#c9a13b] to-transparent rounded-full" />
             </div>
             <p className="text-gray-300 max-w-2xl mx-auto mt-4 leading-relaxed">
-              بطاقات دفع دولية، دفع الاشتراكات العالمية، تحويل الأموال وأكثر — كل ما تحتاجه من حلول مالية رقمية في مكان واحد بأمان وسرعة.
+              نوفر لك بطاقات دفع دولية، دفع الاشتراكات العالمية، وحلول التحويل المالي الرقمي بأعلى معايير الأمان والسرعة.
             </p>
           </div>
 
@@ -103,7 +103,7 @@ export default function Home() {
                         href={`/service/${s.slug}`}
                         className="flex-1 text-center py-2.5 rounded-lg border border-white/25 text-white font-bold text-sm hover:bg-white/10 transition-colors"
                       >
-                        تفاصيل
+                        التفاصيل
                       </Link>
                     </div>
                   </div>
@@ -115,8 +115,8 @@ export default function Home() {
           {/* شريط ثقة */}
           <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-3 mt-10 text-sm text-gray-300">
             <span>🔒 معاملات آمنة وموثوقة</span>
-            <span>⚡ تنفيذ فوري خلال دقائق</span>
-            <span>💬 دعم مباشر على مدار الساعة</span>
+            <span>⚡ تنفيذ فوري وسريع</span>
+            <span>💬 دعم فني متكامل</span>
           </div>
         </div>
       </section>
@@ -138,7 +138,7 @@ export default function Home() {
       {/* خدماتنا / المزايا */}
       <section className="py-14 bg-white">
         <div className="container">
-          <SectionTitle>خدماتنا</SectionTitle>
+          <SectionTitle>لماذا تختارنا؟</SectionTitle>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {FEATURES.map((f) => (
               <div key={f.title} className="text-center px-4">
@@ -154,9 +154,9 @@ export default function Home() {
       {/* CTA */}
       <section style={{ background: "linear-gradient(135deg, #0e2a47 0%, #144a6b 60%, #0a1f33 100%)" }}>
         <div className="container py-16 text-center">
-          <h2 className="text-2xl md:text-4xl font-extrabold text-white mb-4">جاهز للانطلاق؟</h2>
+          <h2 className="text-2xl md:text-4xl font-extrabold text-white mb-4">هل أنت مستعد للتميز؟</h2>
           <p className="text-gray-300 max-w-xl mx-auto mb-8">
-            ابدأ معنا اليوم ودعنا نساعدك على تحقيق نجاح حقيقي يليق بطموحك.
+            انضم إلى قائمة عملائنا المتميزين اليوم ودعنا نساعدك في بناء حضور رقمي قوي واحترافي.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <a
@@ -165,7 +165,7 @@ export default function Home() {
               rel="noreferrer"
               className="px-7 py-3 rounded-lg bg-[#c9a13b] text-[#0e2a47] font-bold hover:bg-[#dcb44a] transition-colors"
             >
-              أطلب الآن
+              ابدأ الآن
             </a>
             <a
               href={WHATSAPP_LINK}
